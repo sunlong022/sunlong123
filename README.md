@@ -15,3 +15,8 @@
 
 - Koodo Reader：电子书阅读器，epub、pdf、mobi 都能看 https://github.com/koodo-reader/koodo-reader
 - epub.js：在网页里打开电子书的工具 https://github.com/futurepress/epub.js
+
+## 拍照转工整版
+
+- PaddleOCR：中文文字识别，拍照把手写字认出来 https://github.com/PaddlePaddle/PaddleOCR
+- Tesseract：老牌文字识别工具 https://github.com/tesseract-ocr/tesseract
