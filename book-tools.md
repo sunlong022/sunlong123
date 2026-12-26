@@ -47,4 +47,5 @@
 
 - leafthrough：https://github.com/dmtrbrl/leafthrough
   - 演示（看效果）：https://dmtrbrl.github.io/leafthrough/
+  - 演示 three 版：https://dmtrbrl.github.io/leafthrough/three.html
   - 真实 3D 翻页杂志，three.js + TypeScript，页面弯曲像真纸。孙龙看过演示后说把这个存进库。
