@@ -14,5 +14,3 @@
 - isometric-cat-room：https://github.com/mei-lu/isometric-cat-room
   - 等距视角的猫咪小房间，Blender + Three.js 做的微缩小世界。孙龙发来让直接存（2026-12-26 起，他发的链接直接存，不用逐次确认）。
 
-- little-prince-planet-world：https://github.com/MMMvinki/little-prince-planet-world
-  - 治愈系 3D《小王子》星球漫游，React + Three.js。孙龙发来让直接存。
