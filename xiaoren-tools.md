@@ -14,3 +14,6 @@
 - isometric-cat-room：https://github.com/mei-lu/isometric-cat-room
   - 等距视角的猫咪小房间，Blender + Three.js 做的微缩小世界。孙龙发来让直接存（2026-12-26 起，他发的链接直接存，不用逐次确认）。
 
+
+- aeternum（水晶球小镇）：https://github.com/songyiting2019-art/aeternum
+  - 演示：https://aeternum-world.pages.dev/ 。玻璃雪球里装一个微缩高山小镇，能转着看。孙龙说要这个。
