@@ -17,3 +17,6 @@
 
 - aeternum（水晶球小镇）：https://github.com/songyiting2019-art/aeternum
   - 演示：https://aeternum-world.pages.dev/ 。玻璃雪球里装一个微缩高山小镇，能转着看。孙龙说要这个。
+
+- miniature-dioramas：https://github.com/LiskyS/miniature-dioramas
+  - 手工搭的 three.js 微缩场景合集，CozyClay 同方向。孙龙发来让直接存。
