@@ -10,3 +10,6 @@
 
 - interactive-3d-event-badge：https://github.com/daffahaidar/interactive-3d-event-badge
   - 59 星。立体小徽章挂在绳子上晃，拖着能甩，像 Vercel 官网那种效果。孙龙看过说存进去。
+
+- isometric-cat-room：https://github.com/mei-lu/isometric-cat-room
+  - 等距视角的猫咪小房间，Blender + Three.js 做的微缩小世界。孙龙发来让直接存（2026-12-26 起，他发的链接直接存，不用逐次确认）。
