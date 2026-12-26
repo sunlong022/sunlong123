@@ -27,3 +27,18 @@
   - 445 星，2026-12-20 更新。纯 CSS/HTML/JS 做的书架，一排书脊立在架子上。没写明许可，借鉴样式可以，整段搬代码要小心。
 - Zaya：https://github.com/ibra-kdbra/Zaya
   - 52 星，2026-12-16 更新，MIT。把 PDF 做成真实翻书体验的阅读器，纸感和阴影做得细。
+
+## 美观样式补充（2026-12-26，孙龙说第一个立体书挺好，又找了一轮）
+
+这一轮找到的都是小项目，星数不高，适合借鉴样子，不适合整套照搬：
+
+- book-flip：https://github.com/shiarauzo/book-flip
+  - 10 星，2026-12-23 更新。3D 书打开时页面弯曲的动作做得很顺，WebGL 实现。
+- animated-book-slider-threejs：https://github.com/pakagronglb/animated-book-slider-threejs
+  - 12 星，2026-12-09 更新。3D 书滑动展示，画面冲击力强。
+- book-slider-3d：https://github.com/shreejai/book-slider-3d
+  - 13 星。3D 书翻页带声音。
+- casebound：https://github.com/OthmanAdi/casebound
+  - 1 星。精装硬壳书摆在书架上，滚动有重量感，书能抽出来转着看。样子好，太新。
+
+结论：美观主力还是 3d-book-image-css-generator（立体封面）+ virtual-bookshelf（书架样子），上面几个当灵感参考。
