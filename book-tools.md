@@ -18,3 +18,12 @@
 ## 用法
 
 做翻页书/笔记空间时，先用 react-pageflip；要更细的控制再下沉到 StPageFlip 本体。
+
+## 美观方面（2026-12-26 补）
+
+- 3d-book-image-css-generator：https://github.com/scastiel/3d-book-image-css-generator
+  - 658 星，2026-12-22 更新，MIT。把一张封面图做成立体书：有书脊、有页边厚度、有光影，还能导出 CSS 直接嵌进页面。做书的封面展示、书架上立着的书，用它。
+- virtual-bookshelf：https://github.com/petargyurov/virtual-bookshelf
+  - 445 星，2026-12-20 更新。纯 CSS/HTML/JS 做的书架，一排书脊立在架子上。没写明许可，借鉴样式可以，整段搬代码要小心。
+- Zaya：https://github.com/ibra-kdbra/Zaya
+  - 52 星，2026-12-16 更新，MIT。把 PDF 做成真实翻书体验的阅读器，纸感和阴影做得细。
