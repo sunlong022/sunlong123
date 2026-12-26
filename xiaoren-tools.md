@@ -7,3 +7,6 @@
 - CozyClay：https://github.com/HaD0Yun/CozyClay
   - 演示（看效果）：https://cozyclay.org
   - 1775 星。浏览器里摆弄黏土小人、摆姿势、搭场景的开源软件。AGPL-3.0 许可，免费能用能改；把改过的版本给别人用时要公开代码，自己做空间用没问题。孙龙看过说这个不错，让存进库。
+
+- interactive-3d-event-badge：https://github.com/daffahaidar/interactive-3d-event-badge
+  - 59 星。立体小徽章挂在绳子上晃，拖着能甩，像 Vercel 官网那种效果。孙龙看过说存进去。
