@@ -5,3 +5,4 @@
 - 液态玻璃组件：https://github.com/CruxGarden/plasma-ui （355 星，React 液态玻璃质感组件）
 - 玻璃拟态组件：https://github.com/Jaishree2310/GlassyUI-Components （124 星）
 - 滚动立体页面：https://github.com/adrianhajdin/gsap_macbook_landing （221 星，苹果风滚动 3D 落地页，GSAP+Three.js）
+- 胖乎乎黏土风界面组件：https://github.com/moji2002/1st-pouf （54 星，按钮卡片像捏出来的，孙龙发来让直接存）
