@@ -42,3 +42,9 @@
   - 1 星。精装硬壳书摆在书架上，滚动有重量感，书能抽出来转着看。样子好，太新。
 
 结论：美观主力还是 3d-book-image-css-generator（立体封面）+ virtual-bookshelf（书架样子），上面几个当灵感参考。
+
+## 孙龙亲自挑中的（2026-12-26）
+
+- leafthrough：https://github.com/dmtrbrl/leafthrough
+  - 演示（看效果）：https://dmtrbrl.github.io/leafthrough/
+  - 真实 3D 翻页杂志，three.js + TypeScript，页面弯曲像真纸。孙龙看过演示后说把这个存进库。
