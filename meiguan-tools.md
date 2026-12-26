@@ -1,0 +1,7 @@
+# 美观小部件与效果（孙龙挑的）
+
+- 极简时钟小部件：https://github.com/peter6055/clock-widget （极简可配置，带动画）
+- 会变色的渐变背景：https://github.com/LunarLogic/auroral （286 星，纯 CSS 极光渐变背景）
+- 液态玻璃组件：https://github.com/CruxGarden/plasma-ui （355 星，React 液态玻璃质感组件）
+- 玻璃拟态组件：https://github.com/Jaishree2310/GlassyUI-Components （124 星）
+- 滚动立体页面：https://github.com/adrianhajdin/gsap_macbook_landing （221 星，苹果风滚动 3D 落地页，GSAP+Three.js）
