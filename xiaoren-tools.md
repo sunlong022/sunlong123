@@ -20,3 +20,6 @@
 
 - miniature-dioramas：https://github.com/LiskyS/miniature-dioramas
   - 手工搭的 three.js 微缩场景合集，CozyClay 同方向。孙龙发来让直接存。
+
+- ClayMates：https://github.com/adentxxx/Claymates-Animated-Characters
+  - 演示：https://claymates.fun/ 。胖乎乎黏土小人捏制：选体型、材质、脸、表情、四肢、配饰，捏完能动。最接近搪胶小人厚实感的现成代码，孙龙点了名。
