@@ -29,3 +29,6 @@
 
 - claymation：https://github.com/fournarin/claymation
   - 演示：https://fournarin.github.io/claymation/ 。纯代码黏土定格，带指纹压痕的厚实立体感。孙龙说也存上（2026-12-27）。
+
+- tiny-studio：https://github.com/ezcat207/tiny-studio
+  - 孙龙发来让直接存（2026-12-27）。
