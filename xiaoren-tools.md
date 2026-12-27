@@ -26,3 +26,6 @@
 
 - Mawari：https://github.com/haskaomni/mawari
   - 演示：http://mawari.vibeshell.ai 。360° 手办展台，可转、亚克力盒。孙龙发来让直接存（2026-12-27）。
+
+- claymation：https://github.com/fournarin/claymation
+  - 演示：https://fournarin.github.io/claymation/ 。纯代码黏土定格，带指纹压痕的厚实立体感。孙龙说也存上（2026-12-27）。
