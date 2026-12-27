@@ -36,3 +36,9 @@
 - 许可：MIT，免费使用（Pro 大组件不在仓库里）
 - 用途：顺滑小动效组件，适合 AI 界面
 - 记录：2026-12-27 老大点名，双向存。
+
+## liquid-glass-components
+- 网址：https://github.com/jcm-developer/liquid-glass-components
+- 许可：MIT，免费使用
+- 用途：纯 CSS 液态玻璃，零依赖，复制就能用
+- 记录：2026-12-27 老大点名，双向存。
