@@ -23,3 +23,6 @@
 
 - ClayMates：https://github.com/adentxxx/Claymates-Animated-Characters
   - 演示：https://claymates.fun/ 。胖乎乎黏土小人捏制：选体型、材质、脸、表情、四肢、配饰，捏完能动。最接近搪胶小人厚实感的现成代码，孙龙点了名。
+
+- Mawari：https://github.com/haskaomni/mawari
+  - 演示：http://mawari.vibeshell.ai 。360° 手办展台，可转、亚克力盒。孙龙发来让直接存（2026-12-27）。
