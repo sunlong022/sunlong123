@@ -108,3 +108,9 @@
 - 许可：MIT，免费
 - 用途：3D潮玩小人，设计师玩具风头像、房间
 - 老大 2026-12-27 选定，双向存
+
+## Capsule Club UI
+- 地址：https://github.com/finktheartist/capsule-club-ui
+- 许可：免费开源
+- 用途：扭蛋潮玩风组件，3D卡通渲染、全息贴纸
+- 老大 2026-12-27 选定，双向存
