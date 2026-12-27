@@ -96,3 +96,9 @@
 - 许可：MIT，免费
 - 用途：React 动画，布局/手势/滚动动效
 - 老大 2026-12-27 选定，双向存
+
+## anime.js
+- 地址：https://github.com/juliangarnier/anime
+- 许可：MIT，免费
+- 用途：轻量动画引擎
+- 老大 2026-12-27 选定，双向存
