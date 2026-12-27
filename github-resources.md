@@ -114,3 +114,21 @@
 - 许可：免费开源
 - 用途：扭蛋潮玩风组件，3D卡通渲染、全息贴纸
 - 老大 2026-12-27 选定，双向存
+
+## Three.js开源案例集
+- 地址：https://threejs.cc/en/topic/open-source/
+- 许可：免费开源案例集
+- 用途：一堆免费3D网站例子，曼哈顿、玩具小人都有
+- 老大 2026-12-27 选定，双向存
+
+## connect-ai-three
+- 地址：https://github.com/wonseokjung/connect-ai-three
+- 许可：免费开源
+- 用途：说一句生成3D场景，74个热门作品库
+- 老大 2026-12-27 选定，双向存
+
+## Vitrine 3D画廊
+- 地址：https://tympanus.net/codrops/discover/vitrine/
+- 许可：MIT，免费
+- 用途：活的3D画，交互式WebGPU场景画廊
+- 老大 2026-12-27 选定，双向存
