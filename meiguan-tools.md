@@ -9,3 +9,6 @@
 
 - react-awesome-button：https://github.com/rcaferati/react-awesome-button
   - 立体按钮。孙龙复制来让直接存（2026-12-27）。
+
+- liquid-glass-studio：https://github.com/iyinchao/liquid-glass-studio
+  - 液态玻璃。孙龙复制来让直接存（2026-12-27）。
