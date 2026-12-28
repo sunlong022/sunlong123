@@ -132,3 +132,10 @@
 - 许可：MIT，免费
 - 用途：活的3D画，交互式WebGPU场景画廊
 - 老大 2026-12-27 选定，双向存
+
+## LeafThrough 3D杂志翻页
+- 地址：https://github.com/dmtrbrl/leafthrough
+- 演示：https://dmtrbrl.github.io/leafthrough/three.html
+- 许可：MIT，免费，不用登录
+- 用途：3D杂志/相册翻页，纸会弯会卷有影子，翻书翻照片的感觉；three.js，React/Vue/Svelte/Web Component 都能用
+- 老大 2026-12-28 选定（女娲转发的演示），双向存
