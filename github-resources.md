@@ -164,3 +164,23 @@
 - 许可：仓库未标明
 - 用途：社区开源 UE5 GPU 布料插件（基于 NeDO，不含 MetaCloth 软组织双向接触）
 - 记录：2027-01-01 选定存入
+
+## Newton SolverNeDO（PR #8，open 待合并）
+- 地址：https://github.com/newton-physics/newton-neural/pull/8
+- 许可：Apache-2.0（仓库 newton-physics/newton-neural）
+- 状态：open，未合并（2026-12-08 创建，最近更新 2026-12-31 22:09 UTC）
+- 用途：NeDO 官方团队提交的统一求解器（继承自 SolverVBD），支持布料、软体（NeDODeformable，0.5 MB）及实验性刚体（NeDORigid，1.8 MB），新增距离关节；L40 实测（10 次迭代，tf32）：1,089 粒子 1.19 ms/步、10,201 粒子 3.54 ms/步、100,489 粒子 34.03 ms/步。备注：Newton 1.9 已移除 `rigid_compliant_alm=False`（留意版本兼容），CUDA Triton 哈希网格自碰撞在草稿 PR #19 推进
+- 记录：2027-01-01 选定存入
+
+## tinyNeDO
+- 地址：https://github.com/wrong-nebula/tinyNeDO
+- 演示：https://wrong-nebula.github.io/tinyNeDO/
+- 许可：Apache-2.0
+- 用途：极轻量化 Tiny-NeDO v3（26.8 KB FP16 SRAM，3 层多重网格 V-cycle，全程 GPU），覆盖 WebGPU/Three.js、Vulkan 1.3、Metal、CUDA、Unity、Godot 4 与 UE5；浏览器 11 场景 60+ FPS，支持拖拽 .glb/.obj 实时烘焙 64³ 3D SDF 碰撞体、零回读刚柔双向耦合、Cosserat 弹性发丝与实时布料撕裂
+- 记录：2027-01-01 选定存入
+
+## nedo-blender
+- 地址：https://github.com/Ni-zav/nedo-blender
+- 许可：GPL-3.0-or-later（注意与上游 Apache-2.0 不同）
+- 用途：Blender 4.2–5.2+ LTS（含 5.3 测试）插件（v1.7.0），原生 C99（Windows AVX2 多线程 / macOS Accelerate）无需 PyTorch/CUDA/Conda，内置 SHA-256 校验的 2026-12-05、12-08、12-28 .npz 权重，支持可选 Metal/CUDA 加速（RTX 3060 1 万顶点关自碰撞 5 次迭代 CUDA 均值 22.69 ms/子步，较 CPU 快 5.78×；CUDA 模式需 Blender 内置 Python 装有 CUDA 版 PyTorch）
+- 记录：2027-01-01 选定存入
