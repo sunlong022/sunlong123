@@ -145,3 +145,22 @@
 - 许可：MIT
 - 用途：1:1 复刻爆款短视频的 Agent Skill（ffmpeg 量硬参数、10% 网格读坐标、微生理档/强动词档双模板、换人保原片衣服、先锁首帧、贴回原片音轨），方法源自 @LiEvancool；不适合大段中文口播、20 秒以上多人群舞、大镜面+手部魔术及原生 4K 商用交付
 - 记录：2027-01-01 选定存入
+
+## NeDO（官方源码）
+- 地址：https://github.com/zhojyu/nedo
+- 主页：https://zhoujingyu.com/nedo/
+- 许可：Apache-2.0
+- 用途：NeDO 核心神经布料求解器官方源码（Neural Deformable Optimizer，通用神经形变求解器）
+- 记录：2027-01-01 选定存入（关联演示帖：https://x.com/MENGYIZHANG10/status/2137807935019598166/video/1）
+
+## NeDO-Web-Sim
+- 地址：https://github.com/scottstts/NeDO-Web-Sim
+- 许可：Apache-2.0
+- 用途：NeDO 的 WebGPU / Three.js 移植版，可接入 Three.js 项目的 3D 形变模拟库
+- 记录：2027-01-01 选定存入
+
+## UENedo
+- 地址：https://github.com/jadefit/UENedo
+- 许可：仓库未标明
+- 用途：社区开源 UE5 GPU 布料插件（基于 NeDO，不含 MetaCloth 软组织双向接触）
+- 记录：2027-01-01 选定存入
