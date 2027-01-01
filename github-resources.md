@@ -139,3 +139,9 @@
 - 许可：MIT，免费，不用登录
 - 用途：3D杂志/相册翻页，纸会弯会卷有影子，翻书翻照片的感觉；three.js，React/Vue/Svelte/Web Component 都能用
 - 老大 2026-12-28 选定（女娲转发的演示），双向存
+
+## video-replication-1to1-skill
+- 地址：https://github.com/WakeCC/video-replication-1to1-skill
+- 许可：MIT
+- 用途：1:1 复刻爆款短视频的 Agent Skill（ffmpeg 量硬参数、10% 网格读坐标、微生理档/强动词档双模板、换人保原片衣服、先锁首帧、贴回原片音轨），方法源自 @LiEvancool；不适合大段中文口播、20 秒以上多人群舞、大镜面+手部魔术及原生 4K 商用交付
+- 记录：2027-01-01 选定存入
